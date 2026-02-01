@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>View Blood Requests - Life Saviours</title>
+  <link rel="stylesheet" href="fullstyle.css">
+  <script defer src="script.js"></script> <!-- Your combined JS file -->
+</head>
+<body>
+  <header>
+    <h1>🩸 Active Blood Requests</h1>
+    <nav>
+      <a href="index.html">Home</a>
+    </nav>
+  </header>
+
+  <main class="container" id="requests-container">
+    <p>Loading requests...</p>
+  </main>
+
+  <!-- Modal: Eligibility Agreement -->
+  <div id="eligibility-modal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2>Donor Eligibility Agreement</h2>
+      <p>Please confirm that you:</p>
+      <ul>
+        <li>Are aged 18–65 and weigh more than 50kg</li>
+        <li>Have not consumed alcohol in the last 24 hours</li>
+        <li>Have no recent tattoos, surgery, or infections</li>
+        <li>Are free from fever, cough, or chronic illness</li>
+        <li>If female: not menstruating, pregnant, or recently delivered</li>
+      </ul>
+      <label>
+        <input type="checkbox" id="agree-checkbox"> I confirm I meet the above eligibility criteria.
+      </label>
+      <br><br>
+      <button class="confirm-btn" onclick="submitConfirmation()">Confirm Donation</button>
+    </div>
+  </div>
+</body>
+</html>

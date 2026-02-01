@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register | BloodLink</title>
+  <link rel="stylesheet" href="fullstyle.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <div class="register-container">
+    <h2>Create Your Account</h2>
+    <p>Join the BloodLink community.</p>
+
+    <form id="registerForm" action="register.php" method="POST">
+  <label for="name">Full Name</label>
+  <input type="text" id="name" name="name" required>
+
+  <label for="email">Email</label>
+  <input type="email" id="email" name="email" placeholder="abc@gmail.com" required>
+
+  <label for="contact">Contact Number</label>
+  <input type="tel" id="contact" name="contact" required>
+
+  <label for="blood_group">Blood Group</label>
+  <select id="blood_group" name="blood_group" required>
+    <option value="">--Select--</option>
+    <option value="A+">A+</option>
+    <option value="A-">A-</option>
+    <option value="B+">B+</option>
+    <option value="B-">B-</option>
+    <option value="O+">O+</option>
+    <option value="O-">O-</option>
+    <option value="AB+">AB+</option>
+    <option value="AB-">AB-</option>
+  </select>
+
+  <label for="password">Password</label>
+  <input type="password" id="password" name="password" required>
+
+  <label for="confirm">Confirm Password</label>
+  <input type="password" id="confirm" name="confirm" required>
+
+  <button type="submit">Register</button>
+</form>
+
+    <p class="note">Already a member? <a href="login.html">Login here</a></p>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,417 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff8f8;
+  color: #333;
+}
+
+header {
+  background: #390119;
+  color: white;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 50px;
+  vertical-align: middle;
+}
+.logo h1 {
+  display: inline;
+  font-size: 24px;
+  margin-left: 10px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fddede;
+}
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.btn {
+  background: #d32f2f;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.about {
+  padding: 30px 20px;
+  background: #fff0f0;
+  text-align: center;
+}
+
+footer {
+  background: #d32f2f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+/*login*/
+*.login-container {
+  width: 90%;
+  max-width: 400px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #fff0f0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(211, 47, 47, 0.2);
+  text-align: center;
+}
+
+.login-container h2 {
+  color: #d32f2f;
+  margin-bottom: 10px;
+}
+
+.login-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.login-container input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.login-container button {
+  padding: 10px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-container button:hover {
+  background: #b71c1c;
+}
+
+.login-container .note {
+  margin-top: 15px;
+  font-size: 14px;
+}
+/*register*/
+.register-container {
+  width: 90%;
+  max-width: 450px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #fff0f0;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(211, 47, 47, 0.2);
+}
+
+.register-container h2 {
+  color: #d32f2f;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.register-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.register-container input,
+.register-container select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.register-container button {
+  padding: 10px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.register-container button:hover {
+  background: #b71c1c;
+}
+
+.register-container .note {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f8f9fa;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  color: #b30000;
+  font-size: 2rem;
+}
+
+header p {
+  font-size: 1rem;
+  color: #555;
+}
+/*request*/
+/* Main form container */
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form-section {
+  margin-bottom: 25px;
+}
+
+.form-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: #800000;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
+
+select, input[type="text"], input[type="email"] {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input[type="radio"], input[type="checkbox"] {
+  margin-right: 8px;
+}
+
+/* Hide sections by default */
+.hidden {
+  display: none;
+}
+
+/* Custom radio buttons for YES/NO */
+.radio-group {
+  display: flex;
+  gap: 20px;
+  margin-left: 15px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: center;
+}
+
+/* Submit Button */
+.submit-btn {
+  background-color: #b30000;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: block;
+  margin: 30px auto 0;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #8c0000;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .radio-group {
+    flex-direction: column;
+  }
+
+  main {
+    padding: 15px;
+  }
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #c1121f;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+/*view request*/
+.container {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.request-card {
+  background-color: white;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.donate-btn {
+  background-color: #0077b6;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.donate-btn:hover {
+  background-color: #005f8d;
+}
+
+/* Modal Styles */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  padding-top: 80px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4);
+}
+
+.modal-content {
+  background-color: white;
+  margin: auto;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.confirm-btn {
+  margin-top: 1rem;
+  background-color: #28a745;
+  color: white;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+}
+
+.confirm-btn:hover {
+  background-color: #218838;
+}
+
+/* new*/
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #c0392b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+/*myrequest*/
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.request-card {
+  border: 2px solid #e74c3c;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background: #fff0f0;
+}
+
+.request-card h3 {
+  margin-top: 0;
+  color: #c0392b;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+li {
+  padding: 5px 0;
+}
+

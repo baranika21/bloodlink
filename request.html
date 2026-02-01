@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Request Blood | BloodLink</title>
+  <link rel="stylesheet" href="fullstyle.css" />
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="logo.png" alt="BloodLink Logo" />
+      <h1>BloodLink</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="form-container">
+      <h2>🩸 Blood Request Form</h2>
+      <p>Fill out the details carefully. All fields marked with * are mandatory.</p>
+
+      <form action="request.php" method="POST" enctype="multipart/form-data">
+        <fieldset>
+          <legend>1. Requester’s Information</legend>
+          <label>Full Name*</label>
+          <input type="text" name="requester_name" required><br>
+
+          <label>Contact Number (WhatsApp)*</label>
+          <input type="tel" name="contact" required><br>
+
+          <label>Email*</label>
+          <input type="email" name="email" required><br>
+
+          <label>Relation to Patient*</label>
+          <select name="relation" required>
+            <option value="">--Select--</option>
+            <option>Self</option>
+            <option>Friend</option>
+            <option>Relative</option>
+            <option>Other</option>
+          </select><br>
+
+          <label>Is this urgent?*</label>
+          <select name="urgent" required>
+            <option value="">--Select--</option>
+            <option>Yes</option>
+            <option>No</option>
+          </select><br>
+
+          <label>Required Date*</label>
+          <input type="date" name="date" required>
+
+          <label>Preferred Time*</label>
+          <input type="time" name="time" required><br>
+
+          <label>Hospital Name & Location*</label>
+          <input type="text" name="hospital" required><br>
+        </fieldset><br>
+
+        <fieldset>
+          <legend>2. Patient Details</legend>
+          <label>Patient Name*</label>
+          <input type="text" name="patient_name" required><br>
+
+          <label>Patient Age*</label>
+          <input type="number" name="age" required><br>
+
+          <label>Gender*</label>
+          <select name="gender" required>
+            <option value="">--Select--</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+          </select><br>
+
+          <label>Blood Group*</label>
+          <select name="blood_group" required>
+            <option value="">--Select--</option>
+            <option>A+</option><option>A-</option><option>B+</option>
+            <option>B-</option><option>O+</option><option>O-</option>
+            <option>AB+</option><option>AB-</option>
+          </select><br>
+
+          <label>Quantity Needed (Units)*</label>
+          <input type="number" name="units" min="1" max="10" required><br>
+
+          <label>Blood Component Needed*</label>
+          <select name="component" required>
+            <option value="">--Select--</option>
+            <option>Whole Blood</option>
+            <option>Plasma</option>
+            <option>Platelets</option>
+            <option>Red Blood Cells (RBCs)</option>
+          </select><br>
+
+          <label>Diagnosis / Medical Reason</label><br>
+          <textarea name="diagnosis" rows="3" placeholder="Eg. Dengue, surgery, accident..."></textarea><br>
+        </fieldset><br>
+
+        <fieldset>
+          <legend>3. Medical Screening</legend>
+          <label>Currently Admitted in Hospital?*</label>
+          <select name="admitted" required>
+            <option value="">--Select--</option>
+            <option>Yes</option>
+            <option>No</option>
+          </select><br>
+
+          <label>Has patient received blood before?*</label>
+          <select name="received_before" required>
+            <option value="">--Select--</option>
+            <option>Yes</option>
+            <option>No</option>
+          </select><br>
+
+          <label>Is the patient undergoing any surgery?*</label>
+          <select name="surgery" required>
+            <option value="">--Select--</option>
+            <option>Yes</option>
+            <option>No</option>
+          </select><br>
+
+          <label>Medical Complications (optional)</label><br>
+          <textarea name="complications" rows="2"></textarea><br>
+
+          <label>Upload Doctor’s Letter / Report (PDF/JPG)</label>
+          <input type="file" name="document" accept=".pdf, .jpg, .jpeg, .png"><br>
+        </fieldset><br>
+
+        <fieldset>
+          <legend>4. Additional Options</legend>
+          <label>Preferred Donor Gender</label>
+          <select name="preferred_gender">
+            <option value="">--No Preference--</option>
+            <option>Male</option>
+            <option>Female</option>
+          </select><br>
+
+          <label>Note to Donors</label><br>
+          <textarea name="donor_note" rows="3" placeholder="Say something to the donor..."></textarea><br>
+        </fieldset><br>
+
+        <button type="submit" class="submit-btn">Submit Blood Request</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 BloodLink</p>
+  </footer>
+</body>
+</html>
